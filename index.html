@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Expreso Costa Sur S.A.S. — Transporte Especial y Turismo en Pasto y Nariño. +20 años de experiencia, flota Euro VI y rutas desde los Andes hasta el Pacífico.">
+  <meta name="theme-color" content="#0f2419">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://expresocostasur.example/">
+
+  <!-- Open Graph / WhatsApp / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://expresocostasur.example/">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Expreso Costa Sur S.A.S.">
+  <meta property="og:title" content="Expreso Costa Sur S.A.S. | Transporte Especial y Turismo en Nariño">
+  <meta property="og:description" content="+20 años conectando Pasto, La Cocha, Las Lajas, Juanambú y Tumaco con flota Euro VI y respaldo real para viajeros y empresas.">
+  <meta property="og:image" content="https://expresocostasur.example/laguna-cocha-web.webp">
+  <meta property="og:image:secure_url" content="https://expresocostasur.example/laguna-cocha-web.webp">
+  <meta property="og:image:alt" content="Laguna de La Cocha — Expreso Costa Sur S.A.S., Nariño">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Expreso Costa Sur S.A.S. | Transporte Especial y Turismo en Nariño">
+  <meta name="twitter:description" content="Flota Euro VI y +20 años de trayectoria en transporte especial, corporativo y turístico en Nariño.">
+  <meta name="twitter:image" content="https://expresocostasur.example/laguna-cocha-web.webp">
+
+  <title>Expreso Costa Sur S.A.S. | Transporte Especial y Turismo en Nariño</title>
+
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="preload" as="image" href="laguna-cocha-web.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Datos estructurados SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Expreso Costa Sur S.A.S.",
+    "url": "https://expresocostasur.example/",
+    "logo": "https://expresocostasur.example/logo.png",
+    "image": "https://expresocostasur.example/laguna-cocha-web.webp",
+    "description": "Transporte especial, corporativo y turismo receptivo en Pasto y Nariño con flota Euro VI.",
+    "areaServed": "Nariño, Colombia",
+    "email": "ventas@expresocostasur.com",
+    "telephone": "+573127771244",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pasto",
+      "addressRegion": "Nariño",
+      "addressCountry": "CO"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --forest: #0f2419;
+      --forest-mid: #1a3b2a;
+      --pacific: #0e4a67;
+      --pacific-deep: #0b2d3f;
+      --sun: #d99b38;
+      --sun-soft: #f0cf8e;
+      --coast-red: #b54032;
+      --ivory: #f5f1e8;
+      --paper: #fcfaf6;
+      --stone: #dfd7c8;
+      --sand: #c8bca8;
+      --soil: #57483b;
+      --soil-dark: #231c16;
+      --ink: #161310;
+      --whatsapp: #25d366;
+
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      --container: 1240px;
+      --radius: 4px;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font-family: inherit; }
+    ul { list-style: none; }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 clamp(1.25rem, 3.5vw, 2.5rem);
+    }
+
+    /* HEADER FIJO OPACO Y DE ALTO CONTRASTE */
+    .header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(15, 36, 25, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(252, 250, 246, 0.14);
+      transition: background 0.3s var(--ease), border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
+    }
+    .header.scrolled {
+      background: #fcfaf6;
+      border-bottom-color: var(--stone);
+      box-shadow: 0 8px 30px rgba(15, 36, 25, 0.08);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 1.25rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.72rem;
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--paper);
+      white-space: nowrap;
+      transition: color 0.25s var(--ease);
+    }
+    .logo-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--sun);
+      background: #fff;
+      flex-shrink: 0;
+    }
+    .brand em { color: var(--sun-soft); font-style: italic; font-weight: 500; }
+    .header.scrolled .brand { color: var(--forest); }
+    .header.scrolled .brand em { color: var(--coast-red); }
+
+    .nav-links { display: flex; gap: 2rem; align-items: center; }
+    .nav-links a {
+      font-size: 0.84rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: rgba(252, 250, 246, 0.92);
+      position: relative;
+      padding: 0.25rem 0;
+      transition: color 0.25s var(--ease);
+    }
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0; bottom: 0;
+      width: 0; height: 1.5px;
+      background: var(--sun);
+      transition: width 0.25s var(--ease);
+    }
+    .nav-links a:hover::after { width: 100%; }
+    .header.scrolled .nav-links a { color: var(--soil-dark); }
+    .header.scrolled .nav-links a:hover { color: var(--forest); }
+
+    .nav-right { display: flex; align-items: center; gap: 0.85rem; }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid rgba(252, 250, 246, 0.35);
+      border-radius: 999px;
+      padding: 2px;
+      background: rgba(0, 0, 0, 0.2);
+    }
+    .header.scrolled .lang-toggle {
+      border-color: var(--sand);
+      background: var(--ivory);
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: rgba(252, 250, 246, 0.82);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .header.scrolled .lang-btn { color: var(--soil-dark); }
+    .lang-btn.active { background: var(--sun); color: var(--ink); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.5rem;
+      border-radius: var(--radius);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.25s var(--ease), background 0.25s var(--ease), border-color 0.25s var(--ease), color 0.25s var(--ease);
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-sun { background: var(--sun); color: var(--ink); }
+    .btn-sun:hover { background: #e6ac49; }
+    .btn-outline-light {
+      border-color: rgba(252, 250, 246, 0.55);
+      color: var(--paper);
+      background: transparent;
+    }
+    .btn-outline-light:hover { border-color: var(--sun-soft); color: var(--sun-soft); }
+    .btn-outline-dark {
+      border-color: var(--forest);
+      color: var(--forest);
+      background: transparent;
+    }
+    .btn-outline-dark:hover { background: var(--forest); color: var(--paper); }
+    .btn-wa { background: var(--whatsapp); color: #091d11; }
+    .btn-wa:hover { background: #2ce070; }
+
+    .hamburger {
+      display: none;
+      width: 42px; height: 42px;
+      border: 1px solid rgba(252, 250, 246, 0.35);
+      border-radius: var(--radius);
+      background: transparent;
+      color: var(--paper);
+      cursor: pointer;
+      font-size: 1.25rem;
+    }
+    .header.scrolled .hamburger { color: var(--forest); border-color: var(--sand); }
+
+    .mobile-menu {
+      position: fixed;
+      inset: 76px 0 0 0;
+      background: var(--forest);
+      z-index: 999;
+      display: none;
+      flex-direction: column;
+      padding: 2rem 1.5rem;
+      gap: 1.5rem;
+      overflow-y: auto;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      color: var(--paper);
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      border-bottom: 1px solid rgba(252, 250, 246, 0.14);
+      padding-bottom: 0.75rem;
+    }
+
+    /* HERO EDITORIAL */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding: 6.75rem 0 2.75rem;
+      color: var(--paper);
+      background: var(--forest);
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(110deg, rgba(11, 28, 19, 0.93) 0%, rgba(11, 45, 63, 0.82) 56%, rgba(15, 36, 25, 0.70) 100%);
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: end;
+      width: 100%;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--sun-soft);
+      margin-bottom: 1.1rem;
+    }
+    .eyebrow::before { content: ""; width: 30px; height: 1px; background: var(--sun); }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.6rem, 5.4vw, 4.85rem);
+      font-weight: 500;
+      line-height: 0.98;
+      letter-spacing: -0.02em;
+      color: var(--paper);
+      margin-bottom: 1.2rem;
+    }
+    .hero h1 em { font-style: italic; color: var(--sun-soft); }
+    .hero-sub {
+      font-size: clamp(0.98rem, 1.3vw, 1.14rem);
+      color: rgba(252, 250, 246, 0.88);
+      max-width: 52ch;
+      margin-bottom: 1.85rem;
+    }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-bottom: 2.25rem; }
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.25rem;
+      padding-top: 1.35rem;
+      border-top: 1px solid rgba(252, 250, 246, 0.25);
+    }
+    .metric strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 2.5vw, 2.3rem);
+      line-height: 1;
+      color: var(--paper);
+      margin-bottom: 0.2rem;
+    }
+    .metric span { font-size: 0.76rem; color: rgba(252, 250, 246, 0.8); }
+
+    .hero-routes {
+      border-left: 1px solid rgba(240, 207, 142, 0.45);
+      padding-left: 2rem;
+    }
+    .hero-seal {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin-bottom: 1rem;
+    }
+    .hero-seal img {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--sun-soft);
+      background: #fff;
+      flex-shrink: 0;
+    }
+    .hero-routes-tag {
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--sun-soft);
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+    }
+    .hero-routes h2 {
+      font-family: var(--font-serif);
+      font-size: 1.9rem;
+      font-weight: 500;
+      line-height: 1.08;
+    }
+    .route-list { display: grid; gap: 0.7rem; margin-bottom: 1.5rem; }
+    .route-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      font-size: 0.9rem;
+      padding-bottom: 0.55rem;
+      border-bottom: 1px solid rgba(252, 250, 246, 0.16);
+      color: rgba(252, 250, 246, 0.94);
+    }
+    .route-list span {
+      color: var(--sun-soft);
+      font-size: 0.74rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* SECCIONES */
+    .section { padding: clamp(4.5rem, 8vw, 7rem) 0; }
+    .section-ivory { background: var(--ivory); }
+    .section-header {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 1.5rem 3rem;
+      align-items: end;
+      margin-bottom: 3.25rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--stone);
+    }
+    .section-header .eyebrow { color: var(--pacific); margin-bottom: 0.5rem; }
+    .section-header .eyebrow::before { background: var(--pacific); }
+    .section-header h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.25rem, 4.4vw, 3.6rem);
+      font-weight: 500;
+      line-height: 1.02;
+      color: var(--forest);
+    }
+    .section-header p { color: var(--soil); font-size: 1rem; max-width: 52ch; justify-self: end; }
+
+    /* DESTINOS */
+    .dest-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 1.35rem; }
+    .dest-card {
+      grid-column: span 4;
+      position: relative;
+      min-height: 360px;
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      color: var(--paper);
+      background: var(--forest);
+    }
+    .dest-card.featured { grid-column: span 8; min-height: 410px; }
+    .dest-card.half { grid-column: span 6; min-height: 380px; }
+    .dest-img-container { position: absolute; inset: 0; z-index: 1; overflow: hidden; }
+    .dest-img-container img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s var(--ease); }
+    .dest-card:hover .dest-img-container img { transform: scale(1.05); }
+    .dest-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(180deg, rgba(15, 36, 25, 0.12) 0%, rgba(11, 28, 19, 0.56) 52%, rgba(9, 20, 14, 0.92) 100%);
+    }
+    .dest-content { position: relative; z-index: 3; padding: 1.85rem; }
+    .dest-tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--sun-soft);
+      margin-bottom: 0.35rem;
+      display: inline-block;
+    }
+    .dest-card h3 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.7rem, 2.5vw, 2.3rem);
+      font-weight: 600;
+      line-height: 1.05;
+      margin-bottom: 0.5rem;
+      color: var(--paper);
+    }
+    .dest-card p { font-size: 0.92rem; color: rgba(252, 250, 246, 0.88); max-width: 54ch; margin-bottom: 1.15rem; }
+    .dest-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--paper);
+      border-bottom: 1px solid var(--sun);
+      padding-bottom: 0.2rem;
+    }
+
+    /* SERVICIOS */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--stone);
+      border-left: 1px solid var(--stone);
+    }
+    .service-item {
+      padding: 2.25rem 2rem;
+      border-right: 1px solid var(--stone);
+      border-bottom: 1px solid var(--stone);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+      background: var(--paper);
+      transition: background 0.25s var(--ease);
+    }
+    .service-item:hover { background: var(--ivory); }
+    .service-item.highlight { background: var(--forest); color: var(--paper); }
+    .service-item.highlight:hover { background: var(--forest-mid); }
+    .service-idx {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--pacific);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+    .service-item.highlight .service-idx { color: var(--sun-soft); }
+    .service-item h3 {
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: var(--forest);
+      margin-bottom: 0.55rem;
+      line-height: 1.1;
+    }
+    .service-item.highlight h3 { color: var(--paper); }
+    .service-item p { font-size: 0.93rem; color: var(--soil); }
+    .service-item.highlight p { color: rgba(252, 250, 246, 0.84); }
+    .service-cta {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--forest);
+    }
+    .service-item.highlight .service-cta { color: var(--sun-soft); }
+
+    /* RESPALDO */
+    .trust-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--stone);
+    }
+    .trust-brand { display: flex; align-items: center; gap: 1rem; }
+    .trust-brand img {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--sun);
+      background: #fff;
+    }
+    .trust-brand strong { display: block; font-family: var(--font-serif); font-size: 1.65rem; color: var(--forest); line-height: 1.05; }
+    .trust-brand span { font-size: 0.86rem; color: var(--soil); }
+    .trust-band {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--stone);
+      border-bottom: 1px solid var(--stone);
+    }
+    .trust-col { padding: 2.25rem 1.75rem; border-right: 1px solid var(--stone); }
+    .trust-col:last-child { border-right: 0; }
+    .trust-col span { display: block; font-family: var(--font-serif); font-size: 2.4rem; color: var(--coast-red); line-height: 1; margin-bottom: 0.7rem; }
+    .trust-col h3 { font-family: var(--font-serif); font-size: 1.6rem; color: var(--forest); margin-bottom: 0.45rem; }
+    .trust-col p { font-size: 0.9rem; color: var(--soil); }
+
+    /* COTIZACIÓN DIRECTA */
+    .quote-section { background: linear-gradient(140deg, var(--forest) 0%, var(--pacific-deep) 100%); color: var(--paper); }
+    .quote-wrap { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 3rem; align-items: start; }
+    .quote-wrap h2 { font-family: var(--font-serif); font-size: clamp(2.25rem, 4vw, 3.4rem); font-weight: 500; line-height: 1.04; margin-bottom: 1rem; }
+    .quote-wrap p { color: rgba(252, 250, 246, 0.86); margin-bottom: 1.25rem; }
+    .quote-contact {
+      border-top: 1px solid rgba(252, 250, 246, 0.18);
+      padding-top: 1.25rem;
+      font-size: 0.9rem;
+      line-height: 1.8;
+      color: rgba(252, 250, 246, 0.9);
+    }
+    .quote-panel { background: var(--paper); color: var(--ink); border-radius: var(--radius); padding: clamp(1.5rem, 3vw, 2.5rem); }
+    .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
+    .field { display: flex; flex-direction: column; gap: 0.35rem; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--soil-dark); }
+    .field input {
+      border: 1px solid var(--sand);
+      background: var(--ivory);
+      border-radius: var(--radius);
+      padding: 0.82rem 0.95rem;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+    .field input:focus { outline: 0; border-color: var(--pacific); background: #fff; }
+    .form-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+    .form-actions .btn-wa { flex: 1 1 220px; }
+    .form-feedback { font-size: 0.84rem; font-weight: 600; min-height: 1.2rem; color: var(--forest); }
+    .form-feedback.error { color: var(--coast-red); }
+
+    /* FOOTER */
+    .footer { background: var(--soil-dark); color: var(--stone); padding: 4rem 0 calc(4.5rem + env(safe-area-inset-bottom)); }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr repeat(3, 1fr);
+      gap: 2.5rem;
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid rgba(252, 250, 246, 0.14);
+    }
+    .footer h4 { font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sun-soft); margin-bottom: 1rem; }
+    .footer li, .footer p { font-size: 0.88rem; margin-bottom: 0.45rem; }
+    .footer a:hover { color: var(--sun-soft); }
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 1.5rem;
+      font-size: 0.8rem;
+      color: var(--sand);
+    }
+
+    .wa-fab {
+      position: fixed;
+      right: 1.25rem;
+      bottom: calc(1.25rem + env(safe-area-inset-bottom));
+      z-index: 900;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background: var(--whatsapp);
+      color: #091d11;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 0.82rem 1.2rem;
+      border-radius: 999px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+    }
+
+    @media (max-width: 1024px) {
+      .nav-links, .nav-right .btn { display: none; }
+      .hamburger { display: inline-flex; align-items: center; justify-content: center; }
+      .hero-inner, .quote-wrap, .footer-grid { grid-template-columns: 1fr; }
+      .hero-routes { border-left: 0; border-top: 1px solid rgba(240, 207, 142, 0.35); padding-left: 0; padding-top: 1.75rem; }
+      .section-header { grid-template-columns: 1fr; }
+      .section-header p { justify-self: start; }
+      .dest-card, .dest-card.featured, .dest-card.half { grid-column: span 6; }
+      .services-grid, .trust-band { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 680px) {
+      .dest-card, .dest-card.featured, .dest-card.half { grid-column: span 12; min-height: 320px; }
+      .services-grid, .trust-band, .form-grid { grid-template-columns: 1fr; }
+      .trust-col { border-right: 0; border-bottom: 1px solid var(--stone); }
+      .hero-metrics { grid-template-columns: repeat(2, 1fr); }
+      .hero { padding-top: 6.25rem; }
+      .trust-header { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header" id="header">
+    <nav class="container nav" aria-label="Navegación principal">
+      <a href="#" class="brand">
+        <img src="logo.png" alt="Logo Expreso Costa Sur S.A.S." class="logo-mark" decoding="async" onerror="this.src='laguna-cocha-web.webp'">
+        <span>Expreso Costa <em>Sur</em></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#destinos" data-i18n="nav_dest">Destinos</a></li>
+        <li><a href="#servicios" data-i18n="nav_serv">Servicios</a></li>
+        <li><a href="#confianza" data-i18n="nav_trust">Respaldo</a></li>
+        <li><a href="#cotizar" data-i18n="nav_quote">Cotizar</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-toggle" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="#cotizar" class="btn btn-sun" data-i18n="cta_top">Cotizar viaje</a>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Menú móvil" aria-hidden="true">
+    <a href="#destinos" data-i18n="nav_dest">Destinos</a>
+    <a href="#servicios" data-i18n="nav_serv">Servicios</a>
+    <a href="#confianza" data-i18n="nav_trust">Respaldo</a>
+    <a href="#cotizar" data-i18n="nav_quote">Cotizar</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <img src="laguna-cocha-web.webp" alt="" class="hero-bg" fetchpriority="high" decoding="async">
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div>
+          <span class="eyebrow" data-i18n="hero_eyebrow">Pasto &amp; Nariño · Flota Euro VI · +20 años</span>
+          <h1 data-i18n-html="hero_title">Nariño se recorre<br>con <em>respaldo real</em>,<br>no a ciegas.</h1>
+          <p class="hero-sub" data-i18n="hero_sub">
+            Transporte especial, corporativo y rutas diseñadas para que viajeros locales y extranjeros vivan la laguna, el cañón y el Pacífico con puntualidad y seguridad.
+          </p>
+          <div class="hero-cta">
+            <a href="#cotizar" class="btn btn-sun" data-i18n="hero_cta1">Consulta tu contrato</a>
+            <a href="#destinos" class="btn btn-outline-light" data-i18n="hero_cta2">Ver rutas de Nariño</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric"><strong>+20</strong><span data-i18n="m1">Años en Nariño</span></div>
+            <div class="metric"><strong>6</strong><span data-i18n="m2">Rutas insignia</span></div>
+            <div class="metric"><strong>5</strong><span data-i18n="m3">Líneas activas</span></div>
+            <div class="metric"><strong>Euro VI</strong><span data-i18n="m4">Estándar de flota</span></div>
+          </div>
+        </div>
+
+        <aside class="hero-routes" aria-label="Rutas destacadas">
+          <div class="hero-seal">
+            <img src="logo.png" alt="Emblema Expreso Costa Sur S.A.S." decoding="async" onerror="this.style.display='none'">
+            <div>
+              <p class="hero-routes-tag" data-i18n="card_tag">Curaduría receptiva</p>
+              <h2 data-i18n="card_title">Salidas desde Pasto</h2>
+            </div>
+          </div>
+          <ul class="route-list">
+            <li>La Cocha – El Encano <span>Andes</span></li>
+            <li>Santuario de Las Lajas <span>Frontera</span></li>
+            <li>Cañón del Juanambú <span>Aventura</span></li>
+            <li>Tumaco <span>Pacífico</span></li>
+            <li>Chachagüí &amp; El Remolino <span>Descanso</span></li>
+          </ul>
+          <a href="#cotizar" class="btn btn-wa" style="width: 100%;" data-i18n="card_cta">Cotizar por WhatsApp</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-ivory" id="destinos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow" data-i18n="dest_eye">Destinos en Nariño</span>
+            <h2 data-i18n="dest_title">Rutas que elevan la estadía</h2>
+          </div>
+          <p data-i18n="dest_sub">Itinerarios pensados para visitantes extranjeros y grupos que buscan contraste geográfico sin fricción logística.</p>
+        </div>
+
+        <div class="dest-grid">
+          <article class="dest-card featured">
+            <div class="dest-img-container">
+              <img src="laguna-cocha-web.webp" alt="Laguna de La Cocha, El Encano, Nariño" loading="lazy" decoding="async">
+              <div class="dest-overlay"></div>
+            </div>
+            <div class="dest-content">
+              <span class="dest-tag">Destino emblema · 2.800 msnm</span>
+              <h3>La Cocha – El Encano</h3>
+              <p>Espejo de agua altoandino, gastronomía lacustre y traslados coordinados hacia el embarcadero y la isla.</p>
+              <a href="#cotizar" class="dest-action" data-dest="La Cocha – El Encano" data-i18n="dest_cta1">Cotiza ya →</a>
+            </div>
+          </article>
+
+          <article class="dest-card">
+            <div class="dest-img-container">
+              <img src="lagas-web.webp" alt="Santuario de Las Lajas, Ipiales, Nariño" loading="lazy" decoding="async">
+              <div class="dest-overlay"></div>
+            </div>
+            <div class="dest-content">
+              <span class="dest-tag">Arquitectura &amp; frontera</span>
+              <h3>Las Lajas</h3>
+              <p>Santuario gótico sobre el cañón del Guáitara con logística ida y vuelta sin contratiempos.</p>
+              <a href="#cotizar" class="dest-action" data-dest="Las Lajas" data-i18n="dest_cta2">Consultar asesor →</a>
+            </div>
+          </article>
+
+          <article class="dest-card">
+            <div class="dest-img-container">
+              <img src="juanambu-web.webp" alt="Cañón del Juanambú, Nariño" loading="lazy" decoding="async">
+              <div class="dest-overlay"></div>
+            </div>
+            <div class="dest-content">
+              <span class="dest-tag">Geografía &amp; rafting</span>
+              <h3>Cañón del Juanambú</h3>
+              <p>Rutas de aventura y conexión por el norte de Nariño con conductores conocedores de la vía.</p>
+              <a href="#cotizar" class="dest-action" data-dest="Cañón del Juanambú" data-i18n="dest_cta1">Cotiza ya →</a>
+            </div>
+          </article>
+
+          <article class="dest-card">
+            <div class="dest-img-container">
+              <img src="tumaco-web.webp" alt="Playas de Tumaco, costa del Pacífico" loading="lazy" decoding="async">
+              <div class="dest-overlay"></div>
+            </div>
+            <div class="dest-content">
+              <span class="dest-tag">Costa Pacífica</span>
+              <h3>Tumaco</h3>
+              <p>Travesías de largo aliento hacia playas, manglares y cultura del Pacífico nariñense.</p>
+              <a href="#cotizar" class="dest-action" data-dest="Tumaco" data-i18n="dest_cta2">Consultar asesor →</a>
+            </div>
+          </article>
+
+          <article class="dest-card half">
+            <div class="dest-img-container">
+              <img src="chachagui-web.webp" alt="Chachagüí, clima cálido" loading="lazy" decoding="async">
+              <div class="dest-overlay"></div>
+            </div>
+            <div class="dest-content">
+              <span class="dest-tag">Clima cálido</span>
+              <h3>Chachagüí</h3>
+              <p>Escapada rápida desde Pasto para recreación, descanso familiar y jornadas grupales.</p>
+              <a href="#cotizar" class="dest-action" data-dest="Chachagüí" data-i18n="dest_cta1">Cotiza ya →</a>
+            </div>
+          </article>
+
+          <article class="dest-card half">
+            <div class="dest-img-container">
+              <img src="remolino-web.webp" alt="El Remolino, aguas termales y recreación" loading="lazy" decoding="async">
+              <div class="dest-overlay"></div>
+            </div>
+            <div class="dest-content">
+              <span class="dest-tag">Bienestar &amp; grupo</span>
+              <h3>El Remolino</h3>
+              <p>Aguas termales, zonas recreativas y traslados directos para grupos que buscan desconexión.</p>
+              <a href="#cotizar" class="dest-action" data-dest="El Remolino" data-i18n="dest_cta2">Consultar asesor →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow" data-i18n="serv_eye">Servicios</span>
+            <h2 data-i18n="serv_title">Operación a la medida</h2>
+          </div>
+          <p data-i18n="serv_sub">Cinco líneas activas bajo normativa de transporte especial y una unidad dedicada a contratos a medida.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-item">
+            <div>
+              <span class="service-idx">01</span>
+              <h3 data-i18n="s1_t">Transporte Escolar</h3>
+              <p data-i18n="s1_d">Rutas constantes en Pasto, corregimientos y municipios cercanos con enfoque preventivo.</p>
+            </div>
+            <a href="#cotizar" class="service-cta" data-dest="Transporte Escolar" data-i18n="s_cta">Solicitar propuesta →</a>
+          </article>
+
+          <article class="service-item">
+            <div>
+              <span class="service-idx">02</span>
+              <h3 data-i18n="s2_t">Transporte Empresarial</h3>
+              <p data-i18n="s2_d">Movilidad corporativa, contratos puntuales y respaldo para equipos en operación.</p>
+            </div>
+            <a href="#cotizar" class="service-cta" data-dest="Transporte Empresarial" data-i18n="s_cta">Solicitar propuesta →</a>
+          </article>
+
+          <article class="service-item">
+            <div>
+              <span class="service-idx">03</span>
+              <h3 data-i18n="s3_t">Transporte Turístico</h3>
+              <p data-i18n="s3_d">Grupos familiares, turismo receptivo y rutas nacionales o internacionales.</p>
+            </div>
+            <a href="#cotizar" class="service-cta" data-dest="Transporte Turístico" data-i18n="s_cta">Solicitar propuesta →</a>
+          </article>
+
+          <article class="service-item">
+            <div>
+              <span class="service-idx">04</span>
+              <h3 data-i18n="s4_t">Agencia de Viajes</h3>
+              <p data-i18n="s4_d">Coordinación de excursiones, congresos, eventos y logística integral.</p>
+            </div>
+            <a href="#cotizar" class="service-cta" data-dest="Agencia de Viajes" data-i18n="s_cta">Solicitar propuesta →</a>
+          </article>
+
+          <article class="service-item">
+            <div>
+              <span class="service-idx">05</span>
+              <h3 data-i18n="s5_t">Chiva Rumbera</h3>
+              <p data-i18n="s5_d">Recorridos festivos y celebraciones grupales con identidad regional.</p>
+            </div>
+            <a href="#cotizar" class="service-cta" data-dest="Chiva Rumbera" data-i18n="s_cta">Solicitar propuesta →</a>
+          </article>
+
+          <article class="service-item highlight">
+            <div>
+              <span class="service-idx">06 · Euro VI</span>
+              <h3 data-i18n="s6_t">Contratos Especiales</h3>
+              <p data-i18n="s6_d">¿Necesitas un vehículo para varios días o un circuito extranjero? Armamos la cotización al instante.</p>
+            </div>
+            <a href="#cotizar" class="service-cta" data-dest="Contrato Especial" data-i18n="s6_cta">Hablar con asesor →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ivory" id="confianza">
+      <div class="container">
+        <div class="trust-header">
+          <div class="trust-brand">
+            <img src="logo.png" alt="Logo Expreso Costa Sur S.A.S." loading="lazy" decoding="async" onerror="this.style.display='none'">
+            <div>
+              <strong>Expreso Costa Sur S.A.S.</strong>
+              <span data-i18n="trust_sub">Respaldo operativo, seguridad vial y flota Euro VI en Nariño</span>
+            </div>
+          </div>
+          <a href="#cotizar" class="btn btn-outline-dark" data-i18n="hero_cta1">Consulta tu contrato</a>
+        </div>
+
+        <div class="trust-band">
+          <div class="trust-col">
+            <span>01</span>
+            <h3 data-i18n="t1_t">Parque Automotor</h3>
+            <p data-i18n="t1_d">Unidades adaptables según capacidad, terreno y tipo de viaje.</p>
+          </div>
+          <div class="trust-col">
+            <span>02</span>
+            <h3 data-i18n="t2_t">Experiencia</h3>
+            <p data-i18n="t2_d">Más de 20 años resolviendo rutas de montaña, frontera y costa.</p>
+          </div>
+          <div class="trust-col">
+            <span>03</span>
+            <h3 data-i18n="t3_t">Cumplimiento</h3>
+            <p data-i18n="t3_d">Protocolos, documentación al día y puntualidad en cada despacho.</p>
+          </div>
+          <div class="trust-col">
+            <span>04</span>
+            <h3 data-i18n="t4_t">Mantenimiento</h3>
+            <p data-i18n="t4_d">Revisiones preventivas y respaldo Euro VI para mayor eficiencia.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quote-section" id="cotizar">
+      <div class="container quote-wrap">
+        <div>
+          <span class="eyebrow" data-i18n="q_eye">Cotización directa</span>
+          <h2 data-i18n="q_title">Arma tu ruta y envía a WhatsApp</h2>
+          <p data-i18n="q_sub">Sin registros largos ni formularios eternos. Completa los datos clave y abrimos el chat con el resumen listo para Expreso Costa Sur S.A.S.</p>
+          <div class="quote-contact">
+            Correo: ventas@expresocostasur.com<br>
+            Líneas: (+57) 312 777 1244 · (+57) 312 777 1245<br>
+            Fijos: (602) 720 6952 · (602) 721 4630
+          </div>
+        </div>
+
+        <form class="quote-panel" id="quoteForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="nombre" data-i18n="f_name">Nombre</label>
+              <input id="nombre" name="nombre" type="text" placeholder="Tu nombre completo" required>
+            </div>
+            <div class="field">
+              <label for="telefono" data-i18n="f_phone">Teléfono / WhatsApp</label>
+              <input id="telefono" name="telefono" type="tel" placeholder="+57 3XX XXX XXXX" required>
+            </div>
+            <div class="field">
+              <label for="origen" data-i18n="f_origin">Origen</label>
+              <input id="origen" name="origen" type="text" value="Pasto, Nariño" required>
+            </div>
+            <div class="field">
+              <label for="destino" data-i18n="f_dest">Destino o servicio</label>
+              <input id="destino" name="destino" type="text" placeholder="La Cocha, Las Lajas, Tumaco..." required>
+            </div>
+            <div class="field">
+              <label for="fecha" data-i18n="f_date">Fecha o mes de salida</label>
+              <input id="fecha" name="fecha" type="date" required>
+            </div>
+            <div class="field">
+              <label for="pasajeros" data-i18n="f_pax">Pasajeros / Días</label>
+              <input id="pasajeros" name="pasajeros" type="text" placeholder="Ej. 12 pax · 2 días" required>
+            </div>
+            <div class="field full">
+              <label for="notas" data-i18n="f_notes">Notas (opcional)</label>
+              <input id="notas" name="notas" type="text" placeholder="Equipaje, idioma, paradas fotográficas...">
+            </div>
+            <div class="field full">
+              <div class="form-actions">
+                <button type="submit" class="btn btn-wa" data-i18n="f_submit">Enviar cotización por WhatsApp</button>
+                <button type="button" class="btn btn-outline-dark" id="copyBtn" data-i18n="f_copy">Copiar resumen</button>
+              </div>
+            </div>
+            <div class="field full">
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="color: var(--paper); margin-bottom: 0.75rem;">
+            <img src="logo.png" alt="Logo Expreso Costa Sur S.A.S." class="logo-mark" loading="lazy" decoding="async" onerror="this.style.display='none'">
+            <span>Expreso Costa <em>Sur</em></span>
+          </div>
+          <p data-i18n="foot_desc">Transporte especial en Pasto y Nariño. Tecnología Euro VI y más de 20 años de trayectoria.</p>
+        </div>
+        <div>
+          <h4 data-i18n="foot_co">Empresa</h4>
+          <ul>
+            <li><a href="#" data-i18n="foot_home">Inicio</a></li>
+            <li><a href="#confianza" data-i18n="foot_fleet">Parque automotor</a></li>
+            <li><a href="#servicios" data-i18n="foot_aff">Afiliaciones</a></li>
+            <li><a href="#cotizar" data-i18n="foot_sup">Proveedores</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="nav_serv">Servicios</h4>
+          <ul>
+            <li><a href="#servicios" data-i18n="foot_s1">Escolar &amp; Empresarial</a></li>
+            <li><a href="#destinos" data-i18n="foot_s2">Turístico &amp; Agencia</a></li>
+            <li><a href="#servicios" data-i18n="s5_t">Chiva Rumbera</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="foot_contact">Contacto</h4>
+          <ul>
+            <li>ventas@expresocostasur.com</li>
+            <li>(+57) 312 777 1244</li>
+            <li>(+57) 312 777 1245</li>
+            <li>(602) 720 6952 · (602) 721 4630</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Expreso Costa Sur S.A.S.</span>
+        <span data-i18n="foot_pol">Calidad · Privacidad · Medioambiente</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-fab" href="https://wa.me/573127771244?text=Hola%2C%20quiero%20cotizar%20un%20viaje%20con%20Expreso%20Costa%20Sur." target="_blank" rel="noopener noreferrer">
+    WhatsApp
+  </a>
+
+  <script>
+    const header = document.getElementById('header');
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 36);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const setMenu = (open) => {
+      mobileMenu.classList.toggle('open', open);
+      hamburger.setAttribute('aria-expanded', String(open));
+      mobileMenu.setAttribute('aria-hidden', String(!open));
+      hamburger.textContent = open ? '✕' : '☰';
+    };
+    hamburger.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('open')));
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && mobileMenu.classList.contains('open')) setMenu(false);
+    });
+
+    const i18n = {
+      es: {
+        nav_dest: 'Destinos', nav_serv: 'Servicios', nav_trust: 'Respaldo', nav_quote: 'Cotizar',
+        cta_top: 'Cotizar viaje',
+        hero_eyebrow: 'Pasto & Nariño · Flota Euro VI · +20 años',
+        hero_title: 'Nariño se recorre<br>con <em>respaldo real</em>,<br>no a ciegas.',
+        hero_sub: 'Transporte especial, corporativo y rutas diseñadas para que viajeros locales y extranjeros vivan la laguna, el cañón y el Pacífico con puntualidad y seguridad.',
+        hero_cta1: 'Consulta tu contrato', hero_cta2: 'Ver rutas de Nariño',
+        m1: 'Años en Nariño', m2: 'Rutas insignia', m3: 'Líneas activas', m4: 'Estándar de flota',
+        card_tag: 'Curaduría receptiva', card_title: 'Salidas desde Pasto', card_cta: 'Cotizar por WhatsApp',
+        dest_eye: 'Destinos en Nariño', dest_title: 'Rutas que elevan la estadía',
+        dest_sub: 'Itinerarios pensados para visitantes extranjeros y grupos que buscan contraste geográfico sin fricción logística.',
+        dest_cta1: 'Cotiza ya →', dest_cta2: 'Consultar asesor →',
+        serv_eye: 'Servicios', serv_title: 'Operación a la medida',
+        serv_sub: 'Cinco líneas activas bajo normativa de transporte especial y una unidad dedicada a contratos a medida.',
+        s1_t: 'Transporte Escolar', s1_d: 'Rutas constantes en Pasto, corregimientos y municipios cercanos con enfoque preventivo.',
+        s2_t: 'Transporte Empresarial', s2_d: 'Movilidad corporativa, contratos puntuales y respaldo para equipos en operación.',
+        s3_t: 'Transporte Turístico', s3_d: 'Grupos familiares, turismo receptivo y rutas nacionales o internacionales.',
+        s4_t: 'Agencia de Viajes', s4_d: 'Coordinación de excursiones, congresos, eventos y logística integral.',
+        s5_t: 'Chiva Rumbera', s5_d: 'Recorridos festivos y celebraciones grupales con identidad regional.',
+        s6_t: 'Contratos Especiales', s6_d: '¿Necesitas un vehículo para varios días o un circuito extranjero? Armamos la cotización al instante.',
+        s_cta: 'Solicitar propuesta →', s6_cta: 'Hablar con asesor →',
+        trust_sub: 'Respaldo operativo, seguridad vial y flota Euro VI en Nariño',
+        t1_t: 'Parque Automotor', t1_d: 'Unidades adaptables según capacidad, terreno y tipo de viaje.',
+        t2_t: 'Experiencia', t2_d: 'Más de 20 años resolviendo rutas de montaña, frontera y costa.',
+        t3_t: 'Cumplimiento', t3_d: 'Protocolos, documentación al día y puntualidad en cada despacho.',
+        t4_t: 'Mantenimiento', t4_d: 'Revisiones preventivas y respaldo Euro VI para mayor eficiencia.',
+        q_eye: 'Cotización directa', q_title: 'Arma tu ruta y envía a WhatsApp',
+        q_sub: 'Sin registros largos ni formularios eternos. Completa los datos clave y abrimos el chat con el resumen listo para Expreso Costa Sur S.A.S.',
+        f_name: 'Nombre', f_phone: 'Teléfono / WhatsApp', f_origin: 'Origen', f_dest: 'Destino o servicio',
+        f_date: 'Fecha o mes de salida', f_pax: 'Pasajeros / Días', f_notes: 'Notas (opcional)',
+        f_submit: 'Enviar cotización por WhatsApp', f_copy: 'Copiar resumen',
+        foot_desc: 'Transporte especial en Pasto y Nariño. Tecnología Euro VI y más de 20 años de trayectoria.',
+        foot_co: 'Empresa', foot_home: 'Inicio', foot_fleet: 'Parque automotor', foot_aff: 'Afiliaciones', foot_sup: 'Proveedores',
+        foot_s1: 'Escolar & Empresarial', foot_s2: 'Turístico & Agencia', foot_contact: 'Contacto',
+        foot_pol: 'Calidad · Privacidad · Medioambiente',
+        err_fields: 'Completa nombre, teléfono, origen, destino, fecha y pasajeros.',
+        err_phone: 'Ingresa un número de teléfono o WhatsApp válido.',
+        ok_open: 'Abriendo WhatsApp con tu cotización...',
+        ok_copy: 'Resumen copiado al portapapeles.',
+        err_copy: 'No se pudo copiar automáticamente; usa el botón de WhatsApp.'
+      },
+      en: {
+        nav_dest: 'Destinations', nav_serv: 'Services', nav_trust: 'Trust', nav_quote: 'Quote',
+        cta_top: 'Get a quote',
+        hero_eyebrow: 'Pasto & Nariño · Euro VI Fleet · 20+ years',
+        hero_title: 'Explore Nariño<br>with <em>real backing</em>,<br>not guesswork.',
+        hero_sub: 'Special transport, corporate mobility, and curated routes so local and international travelers experience the lagoon, canyon, and Pacific with safety and punctuality.',
+        hero_cta1: 'Request contract', hero_cta2: 'Explore Nariño routes',
+        m1: 'Years in Nariño', m2: 'Signature routes', m3: 'Service lines', m4: 'Fleet standard',
+        card_tag: 'Inbound curation', card_title: 'Departures from Pasto', card_cta: 'Quote on WhatsApp',
+        dest_eye: 'Destinations in Nariño', dest_title: 'Routes that elevate the stay',
+        dest_sub: 'Itineraries crafted for international visitors and groups seeking geographic contrast with zero logistical friction.',
+        dest_cta1: 'Get a quote →', dest_cta2: 'Ask an advisor →',
+        serv_eye: 'Services', serv_title: 'Tailored operations',
+        serv_sub: 'Five active lines under special transport regulations plus a dedicated unit for custom contracts.',
+        s1_t: 'School Transport', s1_d: 'Consistent routes across Pasto and nearby municipalities with a preventive safety approach.',
+        s2_t: 'Corporate Transport', s2_d: 'Business mobility, punctual contracts, and reliable backing for operational teams.',
+        s3_t: 'Tourist Transport', s3_d: 'Family groups, inbound tourism, and national or international itineraries.',
+        s4_t: 'Travel Agency', s4_d: 'Full coordination for excursions, congresses, events, and ground logistics.',
+        s5_t: 'Chiva Rumbera', s5_d: 'Festive regional rides and group celebrations with authentic local spirit.',
+        s6_t: 'Special Contracts', s6_d: 'Need a vehicle for multiple days or an international circuit? We build your quote right away.',
+        s_cta: 'Request proposal →', s6_cta: 'Speak to an advisor →',
+        trust_sub: 'Operational backing, road safety, and Euro VI fleet in Nariño',
+        t1_t: 'Fleet', t1_d: 'Units adaptable to capacity, terrain, and trip type.',
+        t2_t: 'Experience', t2_d: 'Over 20 years navigating mountain, border, and coastal routes.',
+        t3_t: 'Compliance', t3_d: 'Protocols, up-to-date documentation, and punctuality on every dispatch.',
+        t4_t: 'Maintenance', t4_d: 'Preventive checks and Euro VI backing for higher efficiency.',
+        q_eye: 'Direct quote', q_title: 'Build your route and send on WhatsApp',
+        q_sub: 'No long sign-ups. Fill in the key details and we open WhatsApp with your summary ready for Expreso Costa Sur S.A.S.',
+        f_name: 'Name', f_phone: 'Phone / WhatsApp', f_origin: 'Origin', f_dest: 'Destination or service',
+        f_date: 'Departure date', f_pax: 'Passengers / Days', f_notes: 'Notes (optional)',
+        f_submit: 'Send quote via WhatsApp', f_copy: 'Copy summary',
+        foot_desc: 'Special transport in Pasto and Nariño. Euro VI technology and over 20 years of experience.',
+        foot_co: 'Company', foot_home: 'Home', foot_fleet: 'Fleet', foot_aff: 'Affiliations', foot_sup: 'Suppliers',
+        foot_s1: 'School & Corporate', foot_s2: 'Tourism & Agency', foot_contact: 'Contact',
+        foot_pol: 'Quality · Privacy · Environment',
+        err_fields: 'Please complete name, phone, origin, destination, date, and passengers.',
+        err_phone: 'Please enter a valid phone or WhatsApp number.',
+        ok_open: 'Opening WhatsApp with your quote...',
+        ok_copy: 'Summary copied to clipboard.',
+        err_copy: 'Could not copy automatically; use the WhatsApp button.'
+      }
+    };
+
+    let currentLang = 'es';
+    const setLanguage = (lang) => {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+      });
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        if (i18n[lang][key]) el.textContent = i18n[lang][key];
+      });
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const key = el.dataset.i18nHtml;
+        if (i18n[lang][key]) el.innerHTML = i18n[lang][key];
+      });
+    };
+
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+    });
+
+    const destinoInput = document.getElementById('destino');
+    document.querySelectorAll('[data-dest]').forEach(link => {
+      link.addEventListener('click', () => { destinoInput.value = link.dataset.dest; });
+    });
+
+    const form = document.getElementById('quoteForm');
+    const feedback = document.getElementById('formFeedback');
+    const copyBtn = document.getElementById('copyBtn');
+
+    const buildSummary = () => {
+      const t = i18n[currentLang];
+      const nombre = document.getElementById('nombre').value.trim();
+      const telefono = document.getElementById('telefono').value.trim();
+      const origen = document.getElementById('origen').value.trim();
+      const destino = document.getElementById('destino').value.trim();
+      const fecha = document.getElementById('fecha').value.trim();
+      const pasajeros = document.getElementById('pasajeros').value.trim();
+      const notas = document.getElementById('notas').value.trim();
+
+      if (!nombre || !telefono || !origen || !destino || !fecha || !pasajeros) {
+        return { error: t.err_fields };
+      }
+      if (telefono.replace(/\D/g, '').length < 7) {
+        return { error: t.err_phone };
+      }
+      const lines = [
+        'Hola Expreso Costa Sur S.A.S., quiero cotizar:',
+        `• Nombre: ${nombre}`,
+        `• Teléfono: ${telefono}`,
+        `• Origen: ${origen}`,
+        `• Destino / Servicio: ${destino}`,
+        `• Fecha: ${fecha}`,
+        `• Pasajeros / Días: ${pasajeros}`
+      ];
+      if (notas) lines.push(`• Notas: ${notas}`);
+      return { text: lines.join('\n') };
+    };
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const result = buildSummary();
+      if (result.error) {
+        feedback.textContent = result.error;
+        feedback.classList.add('error');
+        return;
+      }
+      feedback.classList.remove('error');
+      feedback.textContent = i18n[currentLang].ok_open;
+      window.open(`https://wa.me/573127771244?text=${encodeURIComponent(result.text)}`, '_blank', 'noopener,noreferrer');
+    });
+
+    copyBtn.addEventListener('click', async () => {
+      const result = buildSummary();
+      if (result.error) {
+        feedback.textContent = result.error;
+        feedback.classList.add('error');
+        return;
+      }
+      try {
+        await navigator.clipboard.writeText(result.text);
+        feedback.classList.remove('error');
+        feedback.textContent = i18n[currentLang].ok_copy;
+      } catch {
+        feedback.textContent = i18n[currentLang].err_copy;
+        feedback.classList.add('error');
+      }
+    });
+  </script>
+</body>
+</html>
